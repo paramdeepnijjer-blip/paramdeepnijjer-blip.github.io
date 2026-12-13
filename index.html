@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Paramdeep Nijjer</title>
+<title>Paramdeep Nijjer | Data Science &amp; Engineering</title>
+<meta name="description" content="Paramdeep Nijjer — data science, data engineering and applied machine learning portfolio. Explore projects in NLP, statistical modeling, analytics and computer vision.">
 <link href="https://fonts.googleapis.com/css2?family=Cabinet+Grotesk:wght@400;500;700;800;900&family=Satoshi:wght@300;400;500&display=swap" rel="stylesheet"/>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -186,6 +187,9 @@ footer{border-top:1px solid var(--border);padding:28px 60px;display:flex;align-i
   footer{flex-direction:column;gap:8px;text-align:center;padding:24px}
   .exp-item{grid-template-columns:1fr;gap:6px}
 }
+@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.reveal{opacity:1!important;transform:none!important}}
+@media (pointer:coarse){body{cursor:auto!important}.cursor,.cursor-ring{display:none!important}}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--blue2);outline-offset:3px}
 </style>
 </head>
 <body>
@@ -216,7 +220,7 @@ footer{border-top:1px solid var(--border);padding:28px 60px;display:flex;align-i
   <div class="hero-actions">
     <a href="#projects" class="btn-fill">View Projects ↗</a>
     <a href="#contact" class="btn-ghost">Get In Touch</a>
-    <a href="https://github.com/paramdeepnijjer-blip" target="_blank" class="btn-ghost">GitHub ↗</a>
+    <a href="https://github.com/paramdeepnijjer-blip" target="_blank" rel="noopener noreferrer" class="btn-ghost">GitHub ↗</a>
   </div>
   <div class="hero-stats">
     <div><div class="stat-val">3<span>.9</span></div><div class="stat-label">GPA · Boston University</div></div>
@@ -243,8 +247,8 @@ footer{border-top:1px solid var(--border);padding:28px 60px;display:flex;align-i
         <p>I care about building things that actually get used. Not just models that score well on paper, but <strong>dashboards people open every morning</strong>, pipelines that run clean, and insights that move the needle.</p>
         <p>Right now I'm wrapping up my <strong>MSc in Data Science at Boston University</strong> (3.9 GPA) while preparing to join CN Rail as a Data Analyst Intern. Long game? Big tech — Seattle, NYC, or wherever the hardest problems are.</p>
         <div class="about-links">
-          <a href="https://linkedin.com/in/paramdeepnijjer" target="_blank" class="about-link">💼 LinkedIn</a>
-          <a href="https://github.com/paramdeepnijjer-blip" target="_blank" class="about-link">⌥ GitHub</a>
+          <a href="https://linkedin.com/in/paramdeepnijjer" target="_blank" rel="noopener noreferrer" class="about-link">💼 LinkedIn</a>
+          <a href="https://github.com/paramdeepnijjer-blip" target="_blank" rel="noopener noreferrer" class="about-link">⌥ GitHub</a>
           <a href="mailto:paramdeep.nijjer@gmail.com" class="about-link">✉ Email</a>
         </div>
       </div>
@@ -283,25 +287,39 @@ footer{border-top:1px solid var(--border);padding:28px 60px;display:flex;align-i
     <div class="section-tag">What I've Built</div>
     <h2 class="section-heading">Featured <span>Projects</span></h2>
     <div class="projects-grid">
-      <a href="https://github.com/paramdeepnijjer-blip/Customer-Churn-ML/blob/main/README.md" target="_blank" class="proj-card reveal">
+      <a href="https://github.com/paramdeepnijjer-blip/news-classification-distilbert" target="_blank" rel="noopener noreferrer" class="proj-card reveal">
+        <div class="proj-top"><div class="proj-icon">◈</div><div class="proj-arrow">↗</div></div>
+        <div class="proj-title">News Classification with DistilBERT</div>
+        <div class="proj-desc">Compared embedding baselines, TextCNN and partial transformer fine-tuning across 41 news categories.</div>
+        <div class="proj-metric">200K articles · test macro-F1 0.536</div>
+        <div class="proj-stack"><span class="proj-tag">PyTorch</span><span class="proj-tag">TensorFlow</span><span class="proj-tag">Hugging Face</span><span class="proj-tag">NLP</span></div>
+      </a>
+      <a href="https://github.com/paramdeepnijjer-blip/cervical-biopsy-risk-modeling" target="_blank" rel="noopener noreferrer" class="proj-card reveal">
+        <div class="proj-top"><div class="proj-icon">◈</div><div class="proj-arrow">↗</div></div>
+        <div class="proj-title">Cervical Biopsy Risk Modeling</div>
+        <div class="proj-desc">Evaluated supervised models and unsupervised clustering on an imbalanced clinical dataset, documenting why deployment is not justified.</div>
+        <div class="proj-metric">8 models compared · evaluation-focused capstone</div>
+        <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">PCA</span><span class="proj-tag">Statistics</span></div>
+      </a>
+      <a href="https://github.com/paramdeepnijjer-blip/Customer-Churn-ML/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="proj-card reveal">
         <div class="proj-top"><div class="proj-icon">🔮</div><div class="proj-arrow">↗</div></div>
         <div class="proj-title">Customer Churn Prediction & Retention</div>
         <div class="proj-desc">End-to-end ML pipeline on 7,043 customers using logistic regression with isotonic calibration. Deployed as interactive Streamlit web app with CRM-ready risk banding.</div>
-        <div class="proj-metric">📈 ROC-AUC 0.84 · ~30% churn reduction</div>
+        <div class="proj-metric">📈 Historical ROC-AUC 0.84 · simulated retention value</div>
         <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">Streamlit</span><span class="proj-tag">pandas</span></div>
       </a>
-      <a href="https://github.com/paramdeepnijjer-blip/appointments-forecasting" target="_blank" class="proj-card reveal">
+      <a href="https://github.com/paramdeepnijjer-blip/Appointments-Forecasting" target="_blank" rel="noopener noreferrer" class="proj-card reveal">
         <div class="proj-top"><div class="proj-icon">📈</div><div class="proj-arrow">↗</div></div>
         <div class="proj-title">Appointments Forecasting</div>
-        <div class="proj-desc">Time series analysis comparing AR(1), MA(1), and ARMA(1,1) models on 52-week MacEwan career office data. Applied Box-Cox transformation, ACF/PACF, and outlier detection.</div>
+        <div class="proj-desc">Time series analysis comparing AR(1), MA(1), and ARMA(1,1) models on 52-week MacEwan career office data. Applied transformations, ACF/PACF, and outlier detection.</div>
         <div class="proj-metric">📊 Anomaly detected at Week 41</div>
-        <div class="proj-stack"><span class="proj-tag">R</span><span class="proj-tag">ARIMA</span><span class="proj-tag">SARIMA</span><span class="proj-tag">Time Series</span></div>
+        <div class="proj-stack"><span class="proj-tag">R</span><span class="proj-tag">AR</span><span class="proj-tag">ARMA</span><span class="proj-tag">Time Series</span></div>
       </a>
-      <a href="https://github.com/paramdeepnijjer-blip/AI-Trainer/blob/main/README.md" target="_blank" class="proj-card reveal">
+      <a href="https://github.com/paramdeepnijjer-blip/AI-Trainer/blob/main/README.md" target="_blank" rel="noopener noreferrer" class="proj-card reveal">
         <div class="proj-top"><div class="proj-icon">🏋️</div><div class="proj-arrow">↗</div></div>
         <div class="proj-title">AI Fitness Trainer</div>
         <div class="proj-desc">Real-time computer vision fitness tracker using MediaPipe body landmark detection and OpenCV. Live feedback UI with progress bar, rep counter, and FPS display.</div>
-        <div class="proj-metric">🎯 95% rep-counting accuracy</div>
+        <div class="proj-metric">🎯 Live pose estimation and repetition counting</div>
         <div class="proj-stack"><span class="proj-tag">Python</span><span class="proj-tag">OpenCV</span><span class="proj-tag">MediaPipe</span><span class="proj-tag">NumPy</span></div>
       </a>
     </div>
@@ -389,19 +407,20 @@ footer{border-top:1px solid var(--border);padding:28px 60px;display:flex;align-i
           <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="your@email.com" required/></div>
         </div>
         <div class="form-group"><label class="form-label">Message</label><textarea class="form-textarea" placeholder="What's on your mind?" required></textarea></div>
-        <button type="submit" class="form-btn">Send Message →</button>
+        <button type="submit" class="form-btn">Open email draft →</button>
+        <p class="contact-desc">This opens your email application; messages are not sent by the website.</p>
       </form>
       <div class="contact-socials">
         <a href="mailto:paramdeep.nijjer@gmail.com" class="social-btn">✉ paramdeep.nijjer@gmail.com</a>
-        <a href="https://linkedin.com/in/paramdeepnijjer" target="_blank" class="social-btn">💼 LinkedIn</a>
-        <a href="https://github.com/paramdeepnijjer-blip" target="_blank" class="social-btn">⌥ GitHub</a>
+        <a href="https://linkedin.com/in/paramdeepnijjer" target="_blank" rel="noopener noreferrer" class="social-btn">💼 LinkedIn</a>
+        <a href="https://github.com/paramdeepnijjer-blip" target="_blank" rel="noopener noreferrer" class="social-btn">⌥ GitHub</a>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  <div class="footer-left">Built by <span>Paramdeep Nijjer</span> · Edmonton, AB · 2026</div>
+  <div class="footer-left">Built by <span>Paramdeep Nijjer</span> · Canada · 2026</div>
   <div class="footer-right">Open to roles in data science & analytics</div>
 </footer>
 
@@ -434,10 +453,12 @@ window.addEventListener('scroll',()=>{
 
 function handleSubmit(e){
   e.preventDefault();
-  const btn=e.target.querySelector('.form-btn');
-  btn.textContent='✓ Sent!';
-  btn.style.background='#10b981';
-  setTimeout(()=>{btn.textContent='Send Message →';btn.style.background='';e.target.reset()},3000);
+  const name=e.target.querySelector('input[type="text"]').value;
+  const email=e.target.querySelector('input[type="email"]').value;
+  const message=e.target.querySelector('textarea').value;
+  const subject=encodeURIComponent('Portfolio inquiry from '+name);
+  const body=encodeURIComponent(message+'\n\nFrom: '+name+' ('+email+')');
+  window.location.href='mailto:paramdeep.nijjer@gmail.com?subject='+subject+'&body='+body;
 }
 </script>
 </body>
